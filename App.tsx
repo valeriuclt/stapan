@@ -875,7 +875,7 @@ import { GameState, Scenario, UserAnswer, Question, UserStats, GrammarPoint } fr
 import { SCENARIOS, GRAMMAR_RULES, TEMPLATES, GRAMMAR_ARCHIVE } from './constants';
 import { generateFeedback } from './geminiService';
 
-const INITIAL_TIMER = 15.0;
+const INITIAL_TIMER = 25.0;
 const STATS_KEY = 'stapantimp_v1_stats';
 
 const App: React.FC = () => {
@@ -1585,7 +1585,7 @@ const App: React.FC = () => {
                   : 'bg-gradient-to-r from-emerald-600 to-emerald-700 hover:shadow-[0_0_40px_rgba(34,197,94,0.3)]'
               }`}
             >
-              🚀 Inițiază Sincronizarea
+              🚀 Accept provocarea
             </button>
           </div>
         </div>
@@ -1665,7 +1665,7 @@ const App: React.FC = () => {
                     onClick={startTimer}
                     className={`w-full py-5 md:py-7 rounded-2xl glass-strong text-lg md:text-2xl font-black text-white/70 hover:text-white uppercase tracking-widest hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 animate-border-dance`}
                   >
-                    [ Deschide Canalul ]
+                    [ Raspunde ]
                   </button>
                 ) : (
                   <div className="relative group animate-slide-up">
